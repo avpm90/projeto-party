@@ -1,0 +1,12 @@
+{
+  "files": {
+    "main.css": "/projeto-party/static/css/main.99e061f3.css",
+    "main.js": "/projeto-party/static/js/main.5537489e.js",
+    "static/media/orbita.png": "/projeto-party/static/media/orbita.e7181275dde8e5d9eba8.png",
+    "index.html": "/projeto-party/index.html"
+  },
+  "entrypoints": [
+    "static/css/main.99e061f3.css",
+    "static/js/main.5537489e.js"
+  ]
+}
